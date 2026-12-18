@@ -1,165 +1,1027 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="hi" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ICS Coaching Centre, Palwal | किठवाड़ी चौक</title>
-  <style>
-    :root {
-      --bg: #f6f8fc;
-      --card: #ffffff;
-      --ink: #0f172a;
-      --muted: #475569;
-      --primary: #1d4ed8;
-      --primary-dark: #1e3a8a;
-      --accent: #16a34a;
-      --border: #e2e8f0;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.55;
-    }
-    header {
-      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
-      color: #fff;
-      padding: 28px 18px;
-    }
-    .wrap { max-width: 1020px; margin: 0 auto; }
-    .topbar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: center; }
-    .badge { background: rgba(255,255,255,0.16); padding: 6px 12px; border-radius: 999px; font-size: 13px; }
-    h1 { margin: 14px 0 8px; font-size: clamp(26px, 4vw, 38px); }
-    .hero-sub { margin: 0 0 18px; color: #e2e8f0; max-width: 720px; }
-    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
-    .btn {
-      display: inline-block; padding: 11px 18px; border-radius: 10px;
-      text-decoration: none; font-weight: 600; border: 0; cursor: pointer;
-    }
-    .btn-wa { background: var(--accent); color: #fff; }
-    .btn-light { background: #fff; color: var(--primary-dark); }
-    section { padding: 28px 18px; }
-    h2 { margin: 0 0 14px; font-size: 22px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
-    .card {
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: 14px; padding: 16px; box-shadow: 0 2px 8px rgba(15,23,42,0.04);
-    }
-    .card h3 { margin: 0 0 6px; font-size: 17px; color: var(--primary-dark); }
-    .muted { color: var(--muted); font-size: 14px; }
-    .quiz-opt { display: block; margin: 6px 0; cursor: pointer; }
-    form { display: grid; gap: 10px; }
-    input, select {
-      width: 100%; padding: 10px 12px; border-radius: 8px;
-      border: 1px solid #cbd5e1; font-size: 15px;
-    }
-    footer {
-      background: #0f172a; color: #cbd5e1; padding: 24px 18px; margin-top: 24px;
-    }
-    footer a { color: #93c5fd; text-decoration: none; margin-right: 14px; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICS Coaching Centre, Palwal | हरियाणा का भरोसेमंद कोचिंग संस्थान</title>
+    <meta name="description" content="सरकारी नौकरी की पक्की तैयारी — अब आपके अपने शहर पलवल (किठवाड़ी चौक) में! HSSC, CET, Haryana Police, SSC, MPHW, Banking & Defence Coaching.">
+    
+    <!-- Google Fonts: Poppins & Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'Noto Sans Devanagari', 'sans-serif'],
+                        hindi: ['Noto Sans Devanagari', 'Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#13274F',
+                            900: '#0A192F',
+                            950: '#060F1E',
+                        },
+                        saffron: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body>
-  <header>
-    <div class="wrap">
-      <div class="topbar">
-        <span class="badge">किठवाड़ी चौक, पलवल</span>
-        <span class="badge">कॉल / WhatsApp: +91 9053002045</span>
-      </div>
-      <h1>ICS Coaching Centre, Palwal</h1>
-      <p class="hero-sub">
-        HSSC, CET, Haryana Police, SSC, Banking, Defence और MPHW/MPSW परीक्षाओं की भरोसेमंद तैयारी।
-        बैच शिफ्ट: <strong>8:00 AM – 2:00 PM</strong> और <strong>2:00 PM – 6:00 PM</strong> | सप्ताह में <strong>2 बार टेस्ट</strong>।
-      </p>
-      <div class="btns">
-        <a class="btn btn-wa" href="https://wa.me/919053002045?text=Namaste%20ICS%20Coaching%20Centre%20Palwal%2C%20mujhe%20free%20demo%20aur%20batch%20ki%20jankari%20chahiye." target="_blank">WhatsApp पर जुड़ें</a>
-        <a class="btn btn-light" href="#admission">फ्री डेमो बुक करें</a>
-      </div>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-amber-500 selection:text-white">
+
+    <!-- Top Quick Contact Bar -->
+    <div class="bg-navy-950 text-slate-200 text-xs sm:text-sm py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-4">
+                <a href="tel:+919053002045" class="flex items-center gap-1.5 hover:text-amber-400 transition">
+                    <i class="fa-solid fa-phone-volume text-amber-400"></i>
+                    <span class="font-semibold">+91 9053002045</span>
+                </a>
+                <span class="hidden sm:inline text-slate-600">|</span>
+                <a href="https://maps.google.com/?q=Kithwari+Chowk,+Palwal,+Haryana" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 hover:text-amber-400 transition">
+                    <i class="fa-solid fa-location-dot text-amber-400"></i>
+                    <span>Kithwari Chowk, Palwal, Haryana</span>
+                </a>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="bg-amber-500/20 text-amber-300 border border-amber-500/30 px-2.5 py-0.5 rounded-full text-xs font-medium">
+                    <i class="fa-solid fa-fire text-amber-400 mr-1"></i> New Batches Open
+                </span>
+                <div class="hidden md:flex items-center gap-3 text-slate-400">
+                    <a href="https://www.youtube.com/@icspalwal202" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="hover:text-red-500 transition"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/ics.palwal__9053002045" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="hover:text-pink-500 transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://icscoachingcentre.com" target="_blank" rel="noopener noreferrer" aria-label="Official Website" class="hover:text-amber-400 transition"><i class="fa-solid fa-globe"></i></a>
+                </div>
+            </div>
+        </div>
     </div>
-  </header>
 
-  <section class="wrap">
-    <h2>प्रमुख कोर्सेज</h2>
-    <div class="grid">
-      <div class="card"><h3>HSSC / CET</h3><p class="muted">ग्रुप C व D के लिए सिलेबस-आधारित तैयारी और प्रैक्टिस सेट।</p></div>
-      <div class="card"><h3>Haryana Police</h3><p class="muted">लिखित परीक्षा, हरियाणा GK और नियमित मॉक टेस्ट।</p></div>
-      <div class="card"><h3>SSC &amp; Banking</h3><p class="muted">Maths, Reasoning, English और GK की मजबूत नींव।</p></div>
-      <div class="card"><h3>Defence &amp; MPHW/MPSW</h3><p class="muted">लक्ष्य-आधारित बैच और डाउट क्लियरिंग सेशन।</p></div>
-    </div>
-  </section>
+    <!-- Main Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <!-- Brand Logo & Name -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-navy-900 to-navy-800 flex items-center justify-center text-amber-400 font-extrabold text-xl sm:text-2xl shadow-md border-2 border-amber-400/50 group-hover:scale-105 transition">
+                        ICS
+                    </div>
+                    <div>
+                        <h1 class="text-base sm:text-xl font-extrabold text-navy-900 leading-tight tracking-tight">
+                            ICS Coaching Centre, <span class="text-amber-600">Palwal</span>
+                        </h1>
+                        <p class="text-[11px] sm:text-xs font-semibold text-slate-500">हरियाणा का भरोसेमंद कोचिंग संस्थान</p>
+                    </div>
+                </a>
 
-  <section class="wrap">
-    <h2>बैच समय व सुविधाएँ</h2>
-    <div class="grid">
-      <div class="card"><h3>सुबह का बैच</h3><p class="muted">8:00 AM – 2:00 PM</p></div>
-      <div class="card"><h3>दोपहर का बैच</h3><p class="muted">2:00 PM – 6:00 PM</p></div>
-      <div class="card"><h3>साप्ताहिक टेस्ट</h3><p class="muted">सप्ताह में 2 बार मूल्यांकन और रैंक विश्लेषण।</p></div>
-    </div>
-  </section>
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 font-medium text-sm text-slate-700">
+                    <a href="#courses" class="hover:text-amber-600 transition">हमारे कोर्सेज (Courses)</a>
+                    <a href="#timings" class="hover:text-amber-600 transition">बैच समय व विशेषताएँ</a>
+                    <a href="#mock-test" class="hover:text-amber-600 transition flex items-center gap-1">
+                        <span>ऑनलाइन मॉक टेस्ट</span>
+                        <span class="bg-emerald-100 text-emerald-700 text-[10px] font-bold px-1.5 py-0.5 rounded-full">FREE</span>
+                    </a>
+                    <a href="#admission" class="hover:text-amber-600 transition">फ्री डेमो क्लास</a>
+                    <a href="#contact" class="hover:text-amber-600 transition">संपर्क करें</a>
+                </nav>
 
-  <section class="wrap">
-    <h2>त्वरित मॉक टेस्ट (डेमो)</h2>
-    <div class="card" id="quizBox">
-      <p><strong>प्रश्न 1:</strong> हरियाणा का क्षेत्रफल लगभग कितना है?</p>
-      <label class="quiz-opt"><input type="radio" name="q1" value="1"> 44,212 वर्ग किमी</label>
-      <label class="quiz-opt"><input type="radio" name="q1" value="0"> 28,500 वर्ग किमी</label>
+                <!-- Header CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <a href="https://wa.me/919053002045?text=नमस्ते%20ICS%20Palwal,%20मुझे%20कोचिंग%20बैच%20और%20फ्री%20डेमो%20क्लास%20की%20जानकारी%20चाहिए।" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="#admission" class="bg-amber-500 hover:bg-amber-600 text-navy-950 text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2.5 rounded-xl shadow-sm transition">
+                        Demo बुक करें
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Menu" class="lg:hidden p-2 rounded-xl text-navy-900 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
 
-      <p><strong>प्रश्न 2:</strong> भारत का संविधान कब लागू हुआ?</p>
-      <label class="quiz-opt"><input type="radio" name="q2" value="1"> 26 जनवरी 1950</label>
-      <label class="quiz-opt"><input type="radio" name="q2" value="0"> 15 अगस्त 1947</label>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#courses" class="block py-2.5 px-3 rounded-lg text-slate-700 font-medium hover:bg-amber-50 hover:text-amber-700">हमारे कोर्सेज (Courses)</a>
+            <a href="#timings" class="block py-2.5 px-3 rounded-lg text-slate-700 font-medium hover:bg-amber-50 hover:text-amber-700">बैच का समय व विशेषताएँ</a>
+            <a href="#mock-test" class="block py-2.5 px-3 rounded-lg text-slate-700 font-medium hover:bg-amber-50 hover:text-amber-700">ऑनलाइन मॉक टेस्ट (Free Quiz)</a>
+            <a href="#admission" class="block py-2.5 px-3 rounded-lg text-slate-700 font-medium hover:bg-amber-50 hover:text-amber-700">एडमिशन / डेमो फॉर्म</a>
+            <a href="#contact" class="block py-2.5 px-3 rounded-lg text-slate-700 font-medium hover:bg-amber-50 hover:text-amber-700">लोकेशन व संपर्क</a>
+        </div>
+    </header>
 
-      <button class="btn btn-light" style="border:1px solid var(--primary); margin-top:10px;" onclick="checkQuiz()">स्कोर देखें</button>
-      <p id="quizResult" class="muted" style="margin-top:10px; font-weight:600;"></p>
-    </div>
-  </section>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white py-14 sm:py-20 lg:py-24">
+        <!-- Decorative Background Elements -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amber-400 blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-blue-500 blur-3xl"></div>
+        </div>
 
-  <section class="wrap" id="admission">
-    <h2>एडमिशन / फ्री डेमो पूछताछ</h2>
-    <div class="card">
-      <form onsubmit="sendWA(event)">
-        <input id="sname" type="text" placeholder="छात्र का नाम" required />
-        <input id="sphone" type="tel" placeholder="मोबाइल नंबर" required />
-        <select id="scourse">
-          <option>HSSC / CET</option>
-          <option>Haryana Police</option>
-          <option>SSC</option>
-          <option>Banking</option>
-          <option>Defence</option>
-          <option>MPHW / MPSW</option>
-        </select>
-        <button class="btn btn-wa" type="submit">WhatsApp पर विवरण भेजें</button>
-      </form>
-    </div>
-  </section>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 px-4 py-1.5 rounded-full text-amber-300 text-xs sm:text-sm font-semibold">
+                        <i class="fa-solid fa-award text-amber-400"></i>
+                        <span>हरियाणा का भरोसेमंद कोचिंग संस्थान • Palwal Branch</span>
+                    </div>
 
-  <footer>
-    <div class="wrap">
-      <p><strong>ICS Coaching Centre, Palwal</strong> — किठवाड़ी चौक, पलवल | फ़ोन: +91 9053002045</p>
-      <div>
-        <a href="https://www.youtube.com/@icspalwal202" target="_blank">YouTube</a>
-        <a href="https://www.instagram.com/ics.palwal__9053002045" target="_blank">Instagram</a>
-        <a href="https://icscoachingcentre.com" target="_blank">Official Site</a>
-      </div>
-    </div>
-  </footer>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight">
+                        सरकारी नौकरी की पक्की तैयारी — <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-amber-500">अब आपके अपने शहर पलवल में!</span>
+                    </h2>
 
-  <script>
-    function checkQuiz() {
-      const q1 = document.querySelector('input[name="q1"]:checked');
-      const q2 = document.querySelector('input[name="q2"]:checked');
-      const score = (q1 ? Number(q1.value) : 0) + (q2 ? Number(q2.value) : 0);
-      document.getElementById('quizResult').textContent = 'आपका स्कोर: ' + score + ' / 2';
-    }
-    function sendWA(e) {
-      e.preventDefault();
-      const name = encodeURIComponent(document.getElementById('sname').value.trim());
-      const phone = encodeURIComponent(document.getElementById('sphone').value.trim());
-      const course = encodeURIComponent(document.getElementById('scourse').value);
-      const msg = `Namaste ICS Palwal, Name: ${name}, Phone: ${phone}, Course: ${course}`;
-      window.open(`https://wa.me/919053002045?text=${msg}`, '_blank');
-    }
-  </script>
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        HSSC, Haryana CET, Haryana Police, SSC, MPHW/MPSW, Banking और Defence परीक्षाओं में रिकॉर्ड सिलेक्शन देने वाला संस्थान। अनुभवी शिक्षकों के मार्गदर्शन में आज ही अपनी सफलता सुनिश्चित करें।
+                    </p>
+
+                    <!-- Quick Contact Badges -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
+                        <a href="tel:+919053002045" class="inline-flex items-center gap-2 bg-navy-800/90 border border-slate-700 hover:border-amber-400 px-3.5 py-2 rounded-xl text-xs sm:text-sm transition">
+                            <span class="w-7 h-7 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center"><i class="fa-solid fa-phone"></i></span>
+                            <div class="text-left">
+                                <span class="block text-[10px] text-slate-400">Call / WhatsApp</span>
+                                <span class="font-bold text-white">+91 9053002045</span>
+                            </div>
+                        </a>
+
+                        <a href="https://maps.google.com/?q=Kithwari+Chowk,+Palwal,+Haryana" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-navy-800/90 border border-slate-700 hover:border-amber-400 px-3.5 py-2 rounded-xl text-xs sm:text-sm transition">
+                            <span class="w-7 h-7 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center"><i class="fa-solid fa-map-pin"></i></span>
+                            <div class="text-left">
+                                <span class="block text-[10px] text-slate-400">Center Address</span>
+                                <span class="font-bold text-white">Kithwari Chowk, Palwal</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="#admission" class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 text-navy-950 font-extrabold px-6 py-3.5 rounded-xl shadow-lg shadow-amber-500/25 transition transform hover:-translate-y-0.5 text-sm sm:text-base">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <span>Free Demo Class बुक करें</span>
+                        </a>
+
+                        <a href="#mock-test" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold px-6 py-3.5 rounded-xl backdrop-blur-sm transition text-sm sm:text-base">
+                            <i class="fa-solid fa-laptop-code text-amber-400"></i>
+                            <span>Online Mock Test दें</span>
+                        </a>
+
+                        <a href="https://wa.me/919053002045?text=नमस्ते%20ICS%20Palwal,%20मुझे%20एडमिशन%20और%20बैच%20की%20जानकारी%20चाहिए।" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-5 py-3.5 rounded-xl shadow-lg shadow-emerald-600/20 transition text-sm sm:text-base">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>WhatsApp Chat</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Highlight Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+                        <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Admissions Open 2026</span>
+                                <h3 class="text-xl font-bold text-white mt-0.5">नये स्पेशल टारगेट बैच शुरू</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-400 text-2xl">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3.5">
+                            <div class="bg-navy-950/60 border border-white/10 p-4 rounded-2xl">
+                                <div class="text-amber-400 text-xs font-semibold mb-1"><i class="fa-regular fa-sun mr-1"></i> Morning Shift</div>
+                                <div class="text-base sm:text-lg font-extrabold text-white">8:00 AM – 2:00 PM</div>
+                            </div>
+                            <div class="bg-navy-950/60 border border-white/10 p-4 rounded-2xl">
+                                <div class="text-amber-400 text-xs font-semibold mb-1"><i class="fa-regular fa-clock mr-1"></i> Evening Shift</div>
+                                <div class="text-base sm:text-lg font-extrabold text-white">2:00 PM – 6:00 PM</div>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-200">
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs shrink-0"><i class="fa-solid fa-check"></i></span>
+                                <span>सप्ताह में 2 बार स्पेशल OMR व Online टेस्ट</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs shrink-0"><i class="fa-solid fa-check"></i></span>
+                                <span>संपूर्ण अपडेटेड स्टडी मटेरियल व क्लास नोट्स</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs shrink-0"><i class="fa-solid fa-check"></i></span>
+                                <span>3 दिन की बिल्कुल फ्री डेमो क्लासेज उपलब्ध</span>
+                            </li>
+                        </ul>
+
+                        <div class="pt-1">
+                            <a href="#admission" class="block w-full text-center bg-white text-navy-900 hover:bg-amber-400 hover:text-navy-950 font-bold py-3 rounded-xl transition shadow">
+                                अभी सीट रिजर्व करें <i class="fa-solid fa-arrow-right ml-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses & Exam Preparation Section -->
+    <section id="courses" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+            <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider mb-3">
+                Target Govt. Exams
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900">
+                हमारे प्रमुख कोर्सेज <span class="text-amber-600">(Our Courses)</span>
+            </h2>
+            <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                प्रत्येक परीक्षा के नवीनतम पैटर्न (Latest Exam Pattern) पर आधारित समर्पित बैच और व्यक्तिगत मार्गदर्शन।
+            </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            <!-- Course 1: HSSC & Haryana CET -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 transition duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-landmark"></i>
+                        </div>
+                        <span class="bg-amber-50 text-amber-700 border border-amber-200 text-xs font-bold px-3 py-1 rounded-full">Most Popular</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">HSSC & Haryana CET</h3>
+                    <p class="text-xs font-semibold text-amber-600 mb-3">Group C & Group D Special Batches</p>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        हरियाणा सामान्य ज्ञान (Haryana GK), मैथ्स, रीजनिंग, हिंदी, अंग्रेजी और कंप्यूटर की संपूर्ण तैयारी।
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> NTA पैटर्न पर आधारित प्रैक्टिस सेट</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> जिला-वार हरियाणा GK स्पेशल नोट्स</li>
+                    </ul>
+                </div>
+                <button onclick="selectCourseAndScroll('HSSC / Haryana CET')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    <span>Demo Class बुक करें</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Course 2: Haryana Police -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 transition duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <span class="bg-blue-50 text-blue-700 border border-blue-200 text-xs font-bold px-3 py-1 rounded-full">Khaki Special</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">Haryana Police</h3>
+                    <p class="text-xs font-semibold text-amber-600 mb-3">Constable & Sub-Inspector (SI)</p>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        हरियाणा पुलिस कांस्टेबल एवं सब-इंस्पेक्टर भर्ती के लिए लिखित परीक्षा और फिजिकल मार्गदर्शन।
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> IPC/BNS, कंप्यूटर व पशुपालन स्पेशल क्लास</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> साप्ताहिक फुल-लेंथ OMR मॉक टेस्ट</li>
+                    </ul>
+                </div>
+                <button onclick="selectCourseAndScroll('Haryana Police (Constable / SI)')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    <span>Demo Class बुक करें</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Course 3: SSC -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 transition duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold px-3 py-1 rounded-full">Central Govt.</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">SSC Exams</h3>
+                    <p class="text-xs font-semibold text-amber-600 mb-3">CGL, CHSL, GD Constable & MTS</p>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        केंद्र सरकार की प्रतिष्ठित नौकरियों के लिए एडवांस मैथ्स, रीजनिंग, इंग्लिश और GS की शॉर्ट-ट्रिक क्लासेज।
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> TCS पैटर्न के पिछले वर्षों के प्रश्न हल</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> स्पीड और एक्यूरेसी बढ़ाने पर विशेष जोर</li>
+                    </ul>
+                </div>
+                <button onclick="selectCourseAndScroll('SSC (CGL, CHSL, GD, MTS)')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    <span>Demo Class बुक करें</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Course 4: MPHW / MPSW -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 transition duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-user-nurse"></i>
+                        </div>
+                        <span class="bg-rose-50 text-rose-700 border border-rose-200 text-xs font-bold px-3 py-1 rounded-full">Special Batch</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">MPHW / MPSW</h3>
+                    <p class="text-xs font-semibold text-amber-600 mb-3">Health Worker Special Batches</p>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        स्वास्थ्य कार्यकर्ता (MPHW Male/Female) परीक्षा के लिए विषय-संबंधित नर्सिंग/हेल्थ व कॉमन सिलेबस की विशेष तैयारी।
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> 70% सब्जेक्ट स्पेशल + 30% कॉमन सिलेबस</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> विशेषज्ञ फैकल्टी द्वारा तैयार नोट्स</li>
+                    </ul>
+                </div>
+                <button onclick="selectCourseAndScroll('MPHW / MPSW (Health Worker)')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    <span>Demo Class बुक करें</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Course 5: Banking -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 transition duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-coins"></i>
+                        </div>
+                        <span class="bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-bold px-3 py-1 rounded-full">PO & Clerk</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">Banking Exams</h3>
+                    <p class="text-xs font-semibold text-amber-600 mb-3">IBPS, SBI & RRB (PO / Clerk)</p>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        बैंकिंग क्षेत्र में करियर बनाने के लिए क्वांटिटेटिव एप्टीट्यूड, पज़ल्स, बैंकिंग अवेयरनेस और इंग्लिश की संपूर्ण कोचिंग।
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> प्रीलिम्स और मेन्स दोनों की एकीकृत तैयारी</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> डेली करंट अफेयर्स व फाइनेंशियल डाइजेस्ट</li>
+                    </ul>
+                </div>
+                <button onclick="selectCourseAndScroll('Banking (IBPS, SBI, RRB)')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    <span>Demo Class बुक करें</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Course 6: Defence -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-slate-200/80 transition duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                            <i class="fa-solid fa-jet-fighter"></i>
+                        </div>
+                        <span class="bg-orange-50 text-orange-700 border border-orange-200 text-xs font-bold px-3 py-1 rounded-full">Agniveer & More</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy-900 mb-2">Defence Services</h3>
+                    <p class="text-xs font-semibold text-amber-600 mb-3">Army, Airforce (X/Y) & Navy</p>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        भारतीय सेना, वायुसेना और नौसेना में भर्ती होने का सपना देखने वाले युवाओं के लिए विशेष लिखित परीक्षा बैच।
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> टेक्निकल व नॉन-टेक्निकल दोनों ग्रुप की तैयारी</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-600"></i> साप्ताहिक रैंक आधारित टेस्ट सीरीज</li>
+                    </ul>
+                </div>
+                <button onclick="selectCourseAndScroll('Defence (Army, Airforce, Navy)')" class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    <span>Demo Class बुक करें</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Batch Timings & Key Features Section -->
+    <section id="timings" class="bg-navy-900 text-white py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                <span class="inline-block bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider mb-3">
+                    Schedule & Facilities
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold">
+                    बैच का समय और हमारी विशेषताएँ
+                </h2>
+                <p class="text-slate-300 mt-3 text-sm sm:text-base">
+                    आपकी सुविधा के अनुसार सुबह और दोपहर दो शिफ्ट में नियमित कक्षाएं उपलब्ध हैं।
+                </p>
+            </div>
+
+            <!-- Batch Shift Cards -->
+            <div class="grid md:grid-cols-2 gap-6 sm:gap-8 mb-14">
+                <!-- Morning Shift -->
+                <div class="bg-gradient-to-br from-navy-800 to-navy-950 border border-amber-500/30 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 shadow-lg">
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-500 text-navy-950 flex items-center justify-center text-2xl shrink-0 shadow-md">
+                            <i class="fa-solid fa-sun"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Batch Shift - 01</span>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">Morning Shift (सुबह का बैच)</h3>
+                            <p class="text-2xl sm:text-3xl font-black text-amber-400 mt-2">8:00 AM – 2:00 PM</p>
+                            <p class="text-slate-300 text-xs sm:text-sm mt-1">नियमित 6 घंटे की गहन कक्षाएं एवं डाउट सेशन</p>
+                        </div>
+                    </div>
+                    <button onclick="selectBatchAndScroll('Morning Shift (8:00 AM - 2:00 PM)')" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-sm transition shrink-0">
+                        बैच चुनें
+                    </button>
+                </div>
+
+                <!-- Evening Shift -->
+                <div class="bg-gradient-to-br from-navy-800 to-navy-950 border border-blue-400/30 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 shadow-lg">
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-500 text-white flex items-center justify-center text-2xl shrink-0 shadow-md">
+                            <i class="fa-solid fa-cloud-sun"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-blue-300">Batch Shift - 02</span>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-0.5">Evening Shift (दोपहर का बैच)</h3>
+                            <p class="text-2xl sm:text-3xl font-black text-blue-300 mt-2">2:00 PM – 6:00 PM</p>
+                            <p class="text-slate-300 text-xs sm:text-sm mt-1">कॉलेज छात्रों और वर्किंग उम्मीदवारों के लिए उपयुक्त</p>
+                        </div>
+                    </div>
+                    <button onclick="selectBatchAndScroll('Evening Shift (2:00 PM - 6:00 PM)')" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-sm transition shrink-0">
+                        बैच चुनें
+                    </button>
+                </div>
+            </div>
+
+            <!-- 4 Key Highlights Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-file-pen"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">सप्ताह में 2 बार स्पेशल टेस्ट</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Twice-a-week OMR & Online Tests — परीक्षा के डर को खत्म करने और रैंक सुधारने के लिए नियमित मूल्यांकन।
+                    </p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">अनुभवी और समर्पित फैकल्टी</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Experienced Faculty — कठिन विषयों को भी सरल और ट्रिकी तरीके से समझाने वाले विषय विशेषज्ञ शिक्षक।
+                    </p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">अपडेटेड स्टडी मटेरियल व नोट्स</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Updated Study Material — नवीनतम परीक्षा पैटर्न पर आधारित प्रिंटेड बुक्स, प्रैक्टिस शीट्स और करंट अफेयर्स।
+                    </p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition">
+                    <div class="w-12 h-12 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-white mb-2">फ्री डेमो क्लासेज उपलब्ध</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Free Demo Classes — एडमिशन लेने से पहले हमारी शिक्षण शैली और माहौल को परखने के लिए नि:शुल्क डेमो लें।
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Free Online Mock Test Preview Section -->
+    <section id="mock-test" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+            <span class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider mb-3">
+                <i class="fa-solid fa-bolt"></i> Free Online Practice
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900">
+                ऑनलाइन मॉक टेस्ट <span class="text-amber-600">(5 प्रश्न सैंपल)</span>
+            </h2>
+            <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                अपनी तैयारी अभी परखें! हरियाणा GK, गणित, रीजनिंग, इंडिया GK और हिंदी के 5 महत्वपूर्ण प्रश्नों का उत्तर दें।
+            </p>
+        </div>
+
+        <!-- Quiz Container Card -->
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+            <!-- Quiz Header Bar -->
+            <div class="bg-navy-900 text-white px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-lg bg-amber-500 text-navy-950 font-extrabold flex items-center justify-center text-sm">ICS</span>
+                    <div>
+                        <h3 class="font-bold text-sm sm:text-base">HSSC / CET / SSC Mini Mock Test</h3>
+                        <p class="text-[11px] text-slate-300">सही उत्तर चुनें और तुरंत अपना स्कोर देखें</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 text-xs sm:text-sm font-semibold">
+                    <span id="quiz-progress-badge" class="bg-white/10 px-3 py-1.5 rounded-lg text-amber-300">
+                        प्रश्न 1 / 5
+                    </span>
+                </div>
+            </div>
+
+            <!-- Quiz Body -->
+            <div id="quiz-container" class="p-6 sm:p-8">
+                <!-- Dynamic Quiz Content Injected Here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission & Free Demo Inquiry Form Section -->
+    <section id="admission" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-100 to-white border-t border-slate-200">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+                <!-- Left Info Column -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">
+                        Free Demo Registration
+                    </span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 leading-tight">
+                        एडमिशन / फ्री डेमो क्लास के लिए रजिस्ट्रेशन करें
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        नीचे दिया गया फॉर्म भरें। हमारी काउंसलिंग टीम आपसे संपर्क करेगी या आप सीधे एक क्लिक में अपनी जानकारी हमारे आधिकारिक WhatsApp नंबर पर भेज सकते हैं।
+                    </p>
+
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">कोचिंग का पता (Address)</h4>
+                                <p class="text-slate-600 text-sm mt-0.5">Kithwari Chowk, Palwal, Haryana</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">हेल्पलाइन व व्हाट्सएप नंबर</h4>
+                                <a href="tel:+919053002045" class="text-navy-900 font-bold text-base hover:text-amber-600 transition">+91 9053002045</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Form Column -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-200">
+                        <form id="demo-form" class="space-y-5">
+                            <div>
+                                <label for="studentName" class="block text-sm font-bold text-navy-900 mb-1.5">
+                                    छात्र/छात्रा का नाम (Student Name) <span class="text-red-500">*</span>
+                                </label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                        <i class="fa-solid fa-user"></i>
+                                    </span>
+                                    <input type="text" id="studentName" name="studentName" required placeholder="अपना पूरा नाम लिखें (उदा. राहुल शर्मा)" class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none transition text-sm sm:text-base">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="mobileNumber" class="block text-sm font-bold text-navy-900 mb-1.5">
+                                    मोबाइल / व्हाट्सएप नंबर (Mobile Number) <span class="text-red-500">*</span>
+                                </label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                        <i class="fa-solid fa-phone"></i>
+                                    </span>
+                                    <input type="tel" id="mobileNumber" name="mobileNumber" required pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर लिखें" class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none transition text-sm sm:text-base">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="courseSelect" class="block text-sm font-bold text-navy-900 mb-1.5">
+                                        कोर्स चुनें (Select Exam/Course) <span class="text-red-500">*</span>
+                                    </label>
+                                    <select id="courseSelect" name="courseSelect" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none transition bg-white text-sm sm:text-base">
+                                        <option value="HSSC / Haryana CET">HSSC / Haryana CET (Group C & D)</option>
+                                        <option value="Haryana Police (Constable / SI)">Haryana Police (Constable & SI)</option>
+                                        <option value="SSC (CGL, CHSL, GD, MTS)">SSC (CGL, CHSL, GD, MTS)</option>
+                                        <option value="MPHW / MPSW (Health Worker)">MPHW / MPSW (Health Worker)</option>
+                                        <option value="Banking (IBPS, SBI, RRB)">Banking (IBPS, SBI, RRB)</option>
+                                        <option value="Defence (Army, Airforce, Navy)">Defence (Army, Airforce, Navy)</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="batchSelect" class="block text-sm font-bold text-navy-900 mb-1.5">
+                                        पसंदीदा बैच समय (Preferred Batch) <span class="text-red-500">*</span>
+                                    </label>
+                                    <select id="batchSelect" name="batchSelect" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none transition bg-white text-sm sm:text-base">
+                                        <option value="Morning Shift (8:00 AM - 2:00 PM)">Morning: 8:00 AM - 2:00 PM</option>
+                                        <option value="Evening Shift (2:00 PM - 6:00 PM)">Evening: 2:00 PM - 6:00 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-base">
+                                <i class="fa-solid fa-paper-plane text-amber-400"></i>
+                                <span>फ्री डेमो रजिस्ट्रेशन सबमिट करें</span>
+                            </button>
+                        </form>
+
+                        <!-- Confirmation & One-Click WhatsApp Box (Hidden initially) -->
+                        <div id="form-confirmation" class="hidden mt-6 p-5 sm:p-6 rounded-2xl bg-emerald-50 border-2 border-emerald-500/40 space-y-4">
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-full bg-emerald-600 text-white flex items-center justify-center shrink-0 text-lg">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-extrabold text-emerald-950 text-lg">धन्यवाद! आपका रजिस्ट्रेशन प्राप्त हो गया है।</h4>
+                                    <p id="confirmation-summary" class="text-emerald-800 text-sm mt-1"></p>
+                                </div>
+                            </div>
+
+                            <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3.5 px-5 rounded-xl shadow-md transition flex items-center justify-center gap-2 text-sm sm:text-base">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Send Details on WhatsApp (9053002045)</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location, Social Media & Footer -->
+    <footer id="contact" class="bg-navy-950 text-slate-300 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                <!-- Col 1: Brand Info -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-11 h-11 rounded-xl bg-amber-500 text-navy-950 font-extrabold text-xl flex items-center justify-center">
+                            ICS
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-extrabold text-white">ICS Coaching Centre</h3>
+                            <p class="text-xs text-amber-400 font-semibold">Palwal Branch • Haryana</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        हरियाणा का भरोसेमंद कोचिंग संस्थान। सरकारी नौकरी की तैयारी कर रहे विद्यार्थियों को सर्वश्रेष्ठ शिक्षा, अनुभवी फैकल्टी और सटीक मार्गदर्शन प्रदान करने के लिए समर्पित।
+                    </p>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">त्वरित लिंक (Quick Links)</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#courses" class="hover:text-amber-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs text-amber-500"></i> हमारे कोर्सेज (Courses)</a></li>
+                        <li><a href="#timings" class="hover:text-amber-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs text-amber-500"></i> बैच का समय (Batch Timings)</a></li>
+                        <li><a href="#mock-test" class="hover:text-amber-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs text-amber-500"></i> ऑनलाइन मॉक टेस्ट (Mock Test)</a></li>
+                        <li><a href="#admission" class="hover:text-amber-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs text-amber-500"></i> फ्री डेमो क्लास (Free Demo)</a></li>
+                        <li><a href="https://icscoachingcentre.com" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition flex items-center gap-2"><i class="fa-solid fa-globe text-xs text-amber-500"></i> Official Website (icscoachingcentre.com)</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact & Location -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">संपर्क एवं पता (Location)</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-amber-400 mt-1"></i>
+                            <span>Kithwari Chowk, Palwal, Haryana</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-amber-400"></i>
+                            <a href="tel:+919053002045" class="hover:text-white font-semibold">+91 9053002045</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
+                            <a href="https://wa.me/919053002045" target="_blank" rel="noopener noreferrer" class="hover:text-white">WhatsApp: 9053002045</a>
+                        </li>
+                    </ul>
+                    <a href="https://maps.google.com/?q=Kithwari+Chowk,+Palwal,+Haryana" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 mt-4 bg-white/10 hover:bg-amber-500 hover:text-navy-950 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <span>Google Maps पर लोकेशन देखें</span>
+                    </a>
+                </div>
+
+                <!-- Col 4: Official Social Media -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">ऑफिशियल सोशल मीडिया</h4>
+                    <p class="text-xs text-slate-400 mb-4">लेटेस्ट जॉब अपडेट्स, फ्री क्लासेज और टेस्ट सीरीज के लिए हमारे चैनल्स से जुड़ें:</p>
+                    <div class="space-y-2.5 text-sm">
+                        <a href="https://www.youtube.com/@icspalwal202" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-2.5 rounded-xl bg-white/5 hover:bg-red-600/20 border border-white/10 hover:border-red-500/40 transition">
+                            <i class="fa-brands fa-youtube text-red-500 text-lg"></i>
+                            <span class="font-medium text-white">@icspalwal202</span>
+                        </a>
+                        <a href="https://www.instagram.com/ics.palwal__9053002045" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-2.5 rounded-xl bg-white/5 hover:bg-pink-600/20 border border-white/10 hover:border-pink-500/40 transition">
+                            <i class="fa-brands fa-instagram text-pink-500 text-lg"></i>
+                            <span class="font-medium text-white">@ics.palwal__9053002045</span>
+                        </a>
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-2.5 rounded-xl bg-white/5 hover:bg-blue-600/20 border border-white/10 hover:border-blue-500/40 transition">
+                            <i class="fa-brands fa-facebook text-blue-500 text-lg"></i>
+                            <span class="font-medium text-white">ICS Coaching Centre Palwal</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>© 2026 ICS Coaching Centre, Palwal (Kithwari Chowk). All Rights Reserved.</p>
+                <p>सरकारी नौकरी की पक्की तैयारी — आपके अपने शहर पलवल में!</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick Button (Mobile & Desktop) -->
+    <a href="https://wa.me/919053002045?text=नमस्ते%20ICS%20Palwal,%20मुझे%20कोचिंग%20बैच%20और%20फ्री%20डेमो%20क्लास%20की%20जानकारी%20चाहिए।" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 bg-emerald-600 hover:bg-emerald-500 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // 1. Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Helper Functions to Auto-Select Course or Batch & Scroll to Form
+        function selectCourseAndScroll(courseName) {
+            const select = document.getElementById('courseSelect');
+            select.value = courseName;
+            document.getElementById('admission').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function selectBatchAndScroll(batchName) {
+            const select = document.getElementById('batchSelect');
+            select.value = batchName;
+            document.getElementById('admission').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 3. Interactive 5-Question Online Mock Test Quiz
+        const quizQuestions = [
+            {
+                subject: "Haryana GK (हरियाणा सामान्य ज्ञान)",
+                question: "हरियाणा के किस जिले को 'कॉटन सिटी' (Cotton City) के नाम से भी जाना जाता है?",
+                options: ["पलवल (Palwal)", "रोहतक (Rohtak)", "करनाल (Karnal)", "अंबाला (Ambala)"],
+                answer: 0,
+                explanation: "पलवल को हरियाणा की 'कॉटन सिटी' (Cotton City) के नाम से जाना जाता है।"
+            },
+            {
+                subject: "Mathematics (गणित)",
+                question: "यदि किसी संख्या का 25%, 60 के बराबर है, तो उस संख्या का 40% कितना होगा?",
+                options: ["84", "96", "100", "120"],
+                answer: 1,
+                explanation: "संख्या = (60 × 100) / 25 = 240; अतः 240 का 40% = 96 होगा।"
+            },
+            {
+                subject: "Reasoning (तर्कशक्ति)",
+                question: "श्रृंखला को पूरा करें: 3, 8, 15, 24, 35, ?",
+                options: ["44", "46", "48", "50"],
+                answer: 2,
+                explanation: "अंतर क्रमशः +5, +7, +9, +11, +13 बढ़ रहा है। 35 + 13 = 48।"
+            },
+            {
+                subject: "India GK (भारत का सामान्य ज्ञान)",
+                question: "भारतीय संविधान के किस अनुच्छेद में 'अस्पृश्यता का अंत' (Abolition of Untouchability) वर्णित है?",
+                options: ["अनुच्छेद 14", "अनुच्छेद 17", "अनुच्छेद 19", "अनुच्छेद 21"],
+                answer: 1,
+                explanation: "भारतीय संविधान का अनुच्छेद 17 छुआछूत (अस्पृश्यता) के उन्मूलन से संबंधित है।"
+            },
+            {
+                subject: "Hindi (सामान्य हिंदी)",
+                question: "'यथाशक्ति' शब्द में कौन-सा समास है?",
+                options: ["तत्पुरुष समास", "द्वंद्व समास", "अव्ययीभाव समास", "बहुव्रीहि समास"],
+                answer: 2,
+                explanation: "'यथाशक्ति' (शक्ति के अनुसार) में पहला पद अव्यय 'यथा' होने के कारण अव्ययीभाव समास है।"
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let userScore = 0;
+        let selectedOptionIndex = null;
+        let answerSubmitted = false;
+
+        const quizContainer = document.getElementById('quiz-container');
+        const progressBadge = document.getElementById('quiz-progress-badge');
+
+        function renderQuestion() {
+            const q = quizQuestions[currentQuestionIndex];
+            selectedOptionIndex = null;
+            answerSubmitted = false;
+            progressBadge.textContent = `प्रश्न ${currentQuestionIndex + 1} / ${quizQuestions.length}`;
+
+            let optionsHTML = q.options.map((opt, idx) => `
+                <button type="button" onclick="selectOption(${idx})" id="opt-btn-${idx}"
+                    class="w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-amber-500 hover:bg-amber-50/50 transition flex items-center gap-3.5 font-medium text-slate-800">
+                    <span class="w-8 h-8 rounded-xl bg-slate-100 text-navy-900 font-bold flex items-center justify-center text-sm shrink-0 border border-slate-300">
+                        ${String.fromCharCode(65 + idx)}
+                    </span>
+                    <span class="text-sm sm:text-base">${opt}</span>
+                </button>
+            `).join('');
+
+            quizContainer.innerHTML = `
+                <div class="space-y-6">
+                    <div>
+                        <span class="inline-block bg-navy-900/10 text-navy-900 text-xs font-bold px-3 py-1 rounded-full mb-2">
+                            विषय: ${q.subject}
+                        </span>
+                        <h4 class="text-lg sm:text-xl font-bold text-navy-900 leading-snug">
+                            Q${currentQuestionIndex + 1}. ${q.question}
+                        </h4>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-3.5">
+                        ${optionsHTML}
+                    </div>
+
+                    <div id="quiz-feedback" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+
+                    <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+                        <span class="text-xs text-slate-500">विकल्प चुनने के बाद 'उत्तर जांचें' पर क्लिक करें</span>
+                        <div class="flex items-center gap-3">
+                            <button type="button" id="check-answer-btn" onclick="checkAnswer()" disabled
+                                class="px-5 py-2.5 rounded-xl bg-amber-500 disabled:bg-slate-200 disabled:text-slate-400 hover:bg-amber-600 text-navy-950 font-bold text-sm transition">
+                                उत्तर जांचें (Check)
+                            </button>
+                            <button type="button" id="next-question-btn" onclick="nextQuestion()"
+                                class="hidden px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm transition">
+                                ${currentQuestionIndex === quizQuestions.length - 1 ? 'परिणाम देखें (Result)' : 'अगला प्रश्न →'}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function selectOption(idx) {
+            if (answerSubmitted) return;
+            selectedOptionIndex = idx;
+
+            quizQuestions[currentQuestionIndex].options.forEach((_, i) => {
+                const btn = document.getElementById(`opt-btn-${i}`);
+                if (i === idx) {
+                    btn.classList.remove('border-slate-200');
+                    btn.classList.add('border-amber-500', 'bg-amber-50');
+                } else {
+                    btn.classList.remove('border-amber-500', 'bg-amber-50');
+                    btn.classList.add('border-slate-200');
+                }
+            });
+
+            document.getElementById('check-answer-btn').disabled = false;
+        }
+
+        function checkAnswer() {
+            if (selectedOptionIndex === null || answerSubmitted) return;
+            answerSubmitted = true;
+
+            const q = quizQuestions[currentQuestionIndex];
+            const feedbackEl = document.getElementById('quiz-feedback');
+            const correctBtn = document.getElementById(`opt-btn-${q.answer}`);
+            const selectedBtn = document.getElementById(`opt-btn-${selectedOptionIndex}`);
+
+            correctBtn.classList.remove('border-slate-200', 'border-amber-500', 'bg-amber-50');
+            correctBtn.classList.add('border-emerald-500', 'bg-emerald-50', 'text-emerald-950');
+
+            if (selectedOptionIndex === q.answer) {
+                userScore++;
+                feedbackEl.className = 'p-4 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-900 border border-emerald-200';
+                feedbackEl.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i> <strong>सही उत्तर!</strong> ${q.explanation}`;
+            } else {
+                selectedBtn.classList.remove('border-amber-500', 'bg-amber-50');
+                selectedBtn.classList.add('border-red-500', 'bg-red-50', 'text-red-950');
+                feedbackEl.className = 'p-4 rounded-xl text-sm font-medium bg-red-50 text-red-900 border border-red-200';
+                feedbackEl.innerHTML = `<i class="fa-solid fa-circle-xmark text-red-600 mr-1.5"></i> <strong>गलत उत्तर!</strong> ${q.explanation}`;
+            }
+
+            document.getElementById('check-answer-btn').classList.add('hidden');
+            document.getElementById('next-question-btn').classList.remove('hidden');
+        }
+
+        function nextQuestion() {
+            if (currentQuestionIndex < quizQuestions.length - 1) {
+                currentQuestionIndex++;
+                renderQuestion();
+            } else {
+                renderQuizResult();
+            }
+        }
+
+        function renderQuizResult() {
+            progressBadge.textContent = `टेस्ट पूर्ण!`;
+            const percentage = Math.round((userScore / quizQuestions.length) * 100);
+            let remark = percentage >= 80
+                ? "शानदार प्रदर्शन! आपकी तैयारी बेहतरीन दिशा में है।"
+                : percentage >= 60
+                ? "अच्छा प्रयास! नियमित अभ्यास से आप और बेहतर स्कोर कर सकते हैं।"
+                : "आपको सही मार्गदर्शन और नियमित टेस्ट प्रैक्टिस की आवश्यकता है।";
+
+            const whatsappTestMsg = encodeURIComponent(`नमस्ते ICS Palwal, मैंने वेबसाइट पर 5-प्रश्नों का सैंपल मॉक टेस्ट दिया है (स्कोर: ${userScore}/5)। मुझे फुल 20-प्रश्नों वाले ऑनलाइन/ऑफलाइन टेस्ट सीरीज के लिए रजिस्टर करना है।`);
+
+            quizContainer.innerHTML = `
+                <div class="text-center py-4 space-y-6">
+                    <div class="w-20 h-20 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center text-4xl mx-auto shadow-inner">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Sample Mock Test Result</span>
+                        <h4 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">
+                            आपका स्कोर: <span class="text-amber-600">${userScore} / ${quizQuestions.length}</span> (${percentage}%)
+                        </h4>
+                        <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-xl mx-auto">${remark}</p>
+                    </div>
+
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 max-w-xl mx-auto">
+                        <p class="text-sm font-bold text-navy-900 mb-3">
+                            पूरा 20-प्रश्नों का फुल मॉक टेस्ट और साप्ताहिक OMR टेस्ट सीरीज जॉइन करें:
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                            <a href="https://wa.me/919053002045?text=${whatsappTestMsg}" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-5 py-3 rounded-xl text-sm transition shadow">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Full 20-Q Test के लिए WhatsApp करें</span>
+                            </a>
+                            <a href="#admission"
+                                class="inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold px-5 py-3 rounded-xl text-sm transition">
+                                <span>Free Demo Class बुक करें</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="restartQuiz()" class="text-xs sm:text-sm font-semibold text-slate-500 hover:text-navy-900 underline">
+                        <i class="fa-solid fa-rotate-right mr-1"></i> टेस्ट दोबारा दें (Retake Quiz)
+                    </button>
+                </div>
+            `;
+        }
+
+        function restartQuiz() {
+            currentQuestionIndex = 0;
+            userScore = 0;
+            renderQuestion();
+        }
+
+        // Initialize Quiz on Page Load
+        renderQuestion();
+
+        // 4. Admission / Demo Form Submission & Pre-filled WhatsApp Generator
+        const demoForm = document.getElementById('demo-form');
+        const confirmationBox = document.getElementById('form-confirmation');
+        const confirmationSummary = document.getElementById('confirmation-summary');
+        const whatsappDirectLink = document.getElementById('whatsapp-direct-link');
+
+        demoForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('studentName').value.trim();
+            const mobile = document.getElementById('mobileNumber').value.trim();
+            const course = document.getElementById('courseSelect').value;
+            const batch = document.getElementById('batchSelect').value;
+
+            confirmationSummary.innerHTML = `
+                नाम: <strong>${name}</strong> | मोबाइल: <strong>${mobile}</strong><br>
+                कोर्स: <strong>${course}</strong> | बैच: <strong>${batch}</strong>
+            `;
+
+            const prefilledMessage = encodeURIComponent(
+                `नमस्ते ICS Coaching Centre, Palwal!\n` +
+                `मैं Free Demo Class / Admission के लिए रजिस्ट्रेशन करना चाहता/चाहती हूँ:\n` +
+                `• नाम: ${name}\n` +
+                `• मोबाइल: ${mobile}\n` +
+                `• कोर्स: ${course}\n` +
+                `• पसंदीदा बैच: ${batch}`
+            );
+
+            whatsappDirectLink.href = `https://wa.me/919053002045?text=${prefilledMessage}`;
+            confirmationBox.classList.remove('hidden');
+            confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+    </script>
 </body>
 </html>
